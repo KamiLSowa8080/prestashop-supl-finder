@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>supl_finder</name>
+    <displayName><![CDATA[Supplement Finder – Chat Wizard]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Floating chat-wizard do doboru suplementów. Zadaje pytania o cel i preferencje, filtruje produkty z własnej tabeli MySQL.]]></description>
+    <author><![CDATA[Portfolio Module]]></author>
+    <tab>front_office_features</tab>
+    <is_configurable>0</is_configurable>
+    <need_instance>0</need_instance>
+</module>
